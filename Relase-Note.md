@@ -1,4 +1,4 @@
-## xxx. xx 3. 2016
+## Wed. 2 Mar. 2016
 
 - base AMI to 2015.09.02(HVM)
 - DKAN 7.x-1.11
