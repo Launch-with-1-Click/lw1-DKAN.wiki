@@ -19,8 +19,9 @@ Please fill box with your instnace_id and push `Next Step` to unlock.
 
 ![](./_images/Installation.jpg)
 
-After unlock, you can log in by `username: admin` and `password: YOUR_INSTANCE_ID`.
+### DKAN Login
 
+After unlock, you can log in by `username: admin` and `password: YOUR_INSTANCE_ID`.
 
 ## Manage Service
 
