@@ -40,3 +40,10 @@ service mysqld (start|stop|status)
 MySQL Admin Login: root / YOUR_INSTANCE_ID
 
 
+## Additional Notes
+
+### Using Fast Import Option
+
+From 1.13.3, DKAN provides new parsing option `Fast Import`.
+
+See official document. => http://docs.getdkan.com/en/latest/components/datastore.html#using-the-fast-import-option
