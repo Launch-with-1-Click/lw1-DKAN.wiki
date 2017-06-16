@@ -40,6 +40,15 @@ service mysqld (start|stop|status)
 MySQL Admin Login: root / YOUR_INSTANCE_ID
 
 
+## Upgrade DKAN
+
+Please follow the official documentation below.
+
+http://dkan.readthedocs.io/en/stable/introduction/maintaining.html
+
+The webroot is `/var/www/html`
+
+
 ## Additional Notes
 
 ### Using Fast Import Option
